@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-<title>咖啡小村莊工具箱 v7.5.0</title>
+<title>咖啡小村莊工具箱 v7.5.1</title>
 <meta property="og:title" content="咖啡小村莊工具箱">
 <meta property="og:description" content="專業的咖啡沖煮參數、磨豆機刻度轉換與水質計算工具。">
 <meta property="og:image" content="https://hzroomcafe.github.io/Coffee-Brewing-and-Grind-Size/cover.png">
@@ -1069,6 +1069,10 @@ const i18n = {
     tweak_reset: '重置',
     changelog_title: '版本更新紀錄',
     changelog: [{
+      version: 'v7.5.1',
+      date: '2026.12',
+      changes: ['新增配方：Sherry 6克三段沖（20・60・90）。']
+    }, {
       version: 'v7.5.0',
       date: '2026.12',
       changes: ['手機的沖煮列表改成直接列出配方：搜尋移到最上面，濾杯變成可以左右滑的篩選，不用再一個個展開。', '配方頁的水溫、粉水比、研磨改成一排；換配方的箭頭旁寫出是第幾支。', '診斷頁要等你調整數值或填入味道才顯示結論，手機上三個區塊一次展開一個。', '研磨換算和我的紀錄在還沒有資料時，改成比較清楚的提示。']
@@ -1259,6 +1263,10 @@ const i18n = {
     tweak_reset: 'Reset',
     changelog_title: 'Release Notes',
     changelog: [{
+      version: 'v7.5.1',
+      date: 'Dec 2026',
+      changes: ['New recipe: Sherry 6g Three-Pour (20 · 60 · 90).']
+    }, {
       version: 'v7.5.0',
       date: 'Dec 2026',
       changes: ['On phones the brew list now shows recipes directly: search sits at the top and drippers are a swipeable filter, no more expanding groups.', 'Temperature, ratio and grind now sit in one row on the recipe page, and the recipe arrows say which one you are on.', 'Diagnose only shows a verdict after you change a value or rate the taste, and on phones its three sections open one at a time.', 'Clearer empty states for the grind converter and My brew logs.']
@@ -1449,6 +1457,10 @@ const i18n = {
     tweak_reset: 'リセット',
     changelog_title: 'リリースノート',
     changelog: [{
+      version: 'v7.5.1',
+      date: '2026年12月',
+      changes: ['レシピ追加：Sherry 6グラム3投（20・60・90）。']
+    }, {
       version: 'v7.5.0',
       date: '2026年12月',
       changes: ['スマホのレシピ一覧はレシピを直接表示：検索を一番上に、ドリッパーは横にスワイプできる絞り込みにしました。', 'レシピ画面の湯温・比率・挽き目を一列にし、レシピ切り替えの矢印に何番目かを表示しました。', '診断は数値を変えるか味を入力するまで結論を出さず、スマホでは3つの項目を一つずつ開くようにしました。', 'ミル換算と抽出記録で、データがないときの案内を分かりやすくしました。']
@@ -2185,7 +2197,7 @@ const I18N_EXTRA = {
 };
 Object.keys(I18N_EXTRA).forEach(k => Object.assign(i18n[k], I18N_EXTRA[k]));
 const fmt = (s, vars) => String(s).replace(/\{(\w+)\}/g, (m, k) => vars && vars[k] != null ? vars[k] : m);
-const NEW_RECIPE_IDS = ['switch-perc-immersion-gayo', 'switch-emi-mame', 'sherry-ud71-10g', 'leaves-origami-pinn', 'hario-neo-kasuya-10'];
+const NEW_RECIPE_IDS = ['sherry-6g-3pour', 'switch-perc-immersion-gayo', 'switch-emi-mame', 'sherry-ud71-10g', 'leaves-origami-pinn', 'hario-neo-kasuya-10'];
 const LS = {
   get(k, d) {
     try {
@@ -2746,6 +2758,21 @@ function useDatabases(lang) {
       },
       description: l('有時候，只是想要簡單喝一杯咖啡。這套手法正是為這樣的心情設計的。\n\n濾杯使用無肋骨的平底或錐形濾杯皆可，濾紙需貼合杯壁，選用快速流速款。用接近杯測的研磨度，讓豆子本身的個性充分表達。\n\n研磨度：C40 約 18 格（杯測研磨度）\n水溫：93°C（非常淺焙可提高至 95–96°C）\n總水量：150–160g\n\n【口感調整技巧】\n↗ 清爽乾淨：每段間隔縮短至 20 秒，或總水量推至 160g\n↘ 圓潤平衡：每段間隔拉長至 25 秒，或總水量保持 150g\n\n原始食譜：https://www.instagram.com/p/DWWDQnZDGTu', 'Sometimes you just want a simple, uncomplicated cup — this method is built for exactly that feeling.\n\nUse any ribless flat-bottom or cone dripper with a fast-flow filter paper pressed against the wall. Grind at cupping size to let the bean speak for itself.\n\nGrind: C40 ~18 clicks (cupping size)\nTemp: 93°C (95–96°C for very light roasts)\nTotal water: 150–160g\n\n[Taste adjustments]\n↗ Crisp & Clean: 20s intervals, or push to 160g total\n↘ Round & Balanced: 25s intervals, or keep at 150g\n\nOriginal recipe: https://www.instagram.com/p/DWWDQnZDGTu', 'ときには、シンプルに一杯飲みたいだけ——このメソッドはそんな気分のために作られました。\n\nリブなしの平底または円錐ドリッパーに、速流の濾紙を壁面に密着させて使用します。カッピンググラインドサイズで豆本来の個性を引き出します。\n\n挽き目：C40 約18クリック（カッピングサイズ）\n湯温：93°C（超浅煎りは95–96°C）\n総湯量：150–160g\n\n【味の調整】\n↗ すっきりクリーン：20秒間隔、または160gまで注ぐ\n↘ まろやかバランス：25秒間隔、または150gをキープ\n\nオリジナルレシピ：https://www.instagram.com/p/DWWDQnZDGTu'),
       steps: [rs('tg1', '0:00', pAct, r => l(`大水流高擾動注水至 ${Math.round(40 * r)}g`, `High agitation pour to ${Math.round(40 * r)}g`, `高撹拌で${Math.round(40 * r)}gまで注ぐ`), 40), rs('tg2', '0:20', pAct, r => l(`大水流高擾動注水至 ${Math.round(80 * r)}g`, `High agitation pour to ${Math.round(80 * r)}g`, `高撹拌で${Math.round(80 * r)}gまで注ぐ`), 80), rs('tg3', '0:40', pAct, r => l(`輕柔繞圈注水至 ${Math.round(120 * r)}g`, `Slow circular pour to ${Math.round(120 * r)}g`, `ゆっくり円を描いて${Math.round(120 * r)}gまで注ぐ`), 120), rs('tg4', '1:00', pAct, r => l(`中心注水至 ${Math.round(160 * r)}g（完成，可提前至 ${Math.round(150 * r)}g）`, `Center pour to ${Math.round(160 * r)}g (or stop at ${Math.round(150 * r)}g for balanced)`, `センターポアで${Math.round(160 * r)}gまで（${Math.round(150 * r)}gで止めてもOK）`), 160), rs('tg5', '~2:00', dAct, l('待咖啡液流乾', 'Wait for drawdown', '落ちきるまで待つ'), null)]
+    }, {
+      id: 'sherry-6g-3pour',
+      name: l('Sherry 6克三段沖', 'Sherry 6g Three-Pour', 'Sherry 6グラム3投'),
+      author: 'Sherry 徐詩媛',
+      dripper: 'Sherry UD71',
+      drinkType: 'hot',
+      baseCoffee: 6,
+      temperature: 93,
+      lockedDose: true,
+      baseGrind: {
+        grinder: 'm_c40',
+        val: 25
+      },
+      description: l('Sherry Selection 的少量配方：6g 粉、90g 水（1:15），三段注到 20、60、90g，全程小水柱，約 1 分 11 秒移除濾杯。粉量少所以刻意磨粗，避免粉浸泡太久。用波浪蛋糕濾紙。只需要 6g，很適合拿來試競標豆、瑰夏或手上不多的樣品豆。\n\n💡 沖煮備註：\n1. 研磨：C40 杯測刻度再粗 2–4 格。影片沒給絕對刻度，這裡以杯測 22 格推算為 25 格。\n2. 水溫：水洗 92–94°C；日曬、特殊發酵 89–92°C。\n3. 第二段依處理法換手法：水洗繞圈注水，日曬與特殊發酵單點注水。約 10 秒注入 40g（約 4 g/s）。\n4. 第三段靠近中心小水柱，約 7 秒注完。\n5. 水質：30–50 ppm，比一般沖煮水低。想重現可以先從 40 ppm 試。\n6. 時間是照影片裡電子秤的計時器判讀（影片中間有加速剪輯）。影片最後注到 92g，配方目標是 90g。', 'A small-batch recipe from Sherry Selection: 6g coffee, 90g water (1:15), three pours to 20, 60 and 90g with a thin stream throughout, dripper off at about 1:11. The grind is deliberately coarse for the small dose so the grounds don’t steep too long. Uses wave (flat-bottom) filters. At just 6g it’s handy for trying auction lots, Geisha or small samples.\n\n💡 Notes:\n1. Grind: 2–4 clicks coarser than your C40 cupping setting. The video gives no absolute setting; assuming cupping at 22 gives 25 here.\n2. Water temp: washed 92–94°C; natural and special fermentation 89–92°C.\n3. Change the second pour by process: circular for washed, single-point for natural and special fermentation. About 40g in 10 seconds (~4 g/s).\n4. Third pour: thin stream near the center, done in about 7 seconds.\n5. Water: 30–50 ppm, softer than typical brew water. Start around 40 ppm if you want to reproduce it.\n6. Times are read from the scale timer in the video (parts are sped up). The video ends at 92g; the target is 90g.', 'Sherry Selection の少量レシピ。粉6g・湯90g（1:15）、20・60・90gの3投で、すべて細い湯。約1分11秒でドリッパーを外す。粉が少ないぶん、浸かりすぎないようあえて粗挽きに。ウェーブ（平底）フィルター使用。6gで済むので、オークションロットやゲイシャ、少量のサンプル豆の試飲に向く。\n\n💡 メモ:\n1. 挽き目：C40 のカッピング設定より2〜4クリック粗く。動画に絶対値がないため、カッピング22として25と推定。\n2. 湯温：ウォッシュト92〜94℃、ナチュラル・特殊発酵89〜92℃。\n3. 2投目は精製で注ぎ方を変える：ウォッシュトは円を描き、ナチュラル・特殊発酵は一点注ぎ。約10秒で40g（約4 g/s）。\n4. 3投目は中心近くに細い湯で、約7秒。\n5. 水質：30〜50 ppm と一般的な抽出用水より軟らかめ。再現するなら40 ppm前後から。\n6. 時間は動画内のスケールのタイマーで読み取り（途中に早送りあり）。動画では最後92gまで注いでおり、目標は90g。'),
+      steps: [rs('s6a', '0:00–0:05', pAct, l('小水柱注水至 20g，讓粉充分浸濕', 'Thin stream to 20g, wetting all the grounds', '細い湯で20gまで、粉全体を湿らせる'), 20), rs('s6b', '0:05', mAct, l('悶蒸到 0:20', 'Bloom until 0:20', '0:20まで蒸らす'), null), rs('s6c', '0:20–0:30', pAct, l('小水柱注水至 60g（水洗繞圈；日曬、特殊發酵單點）', 'Thin stream to 60g (washed: circles; natural/fermented: single point)', '細い湯で60gまで（ウォッシュトは円、ナチュラル・特殊発酵は一点）'), 60), rs('s6d', '0:30', l('等待', 'Wait', '待つ'), l('等水位降到接近粉床', 'Wait until the water drops near the bed', '湯面が粉面近くまで下がるのを待つ'), null), rs('s6e', '0:45–0:52', pAct, l('靠近中心小水柱注水至 90g', 'Thin stream near the center to 90g', '中心近くに細い湯で90gまで'), 90), rs('s6f', '0:52', l('等待', 'Wait', '待つ'), l('等待滴濾', 'Let it drain', '落ちるのを待つ'), null), rs('s6g', '1:11', dAct, l('移除濾杯', 'Remove the dripper', 'ドリッパーを外す'), null)]
     }, {
       id: 'sherry-ud71-10g',
       name: l('Sherry 10克萃', 'Sherry 10g Brew', 'Sherry 10グラム抽出'),
