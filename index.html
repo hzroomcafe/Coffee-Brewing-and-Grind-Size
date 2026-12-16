@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-<title>咖啡小村莊工具箱 v7.5.1</title>
+<title>咖啡小村莊工具箱 v7.5.5</title>
 <meta property="og:title" content="咖啡小村莊工具箱">
 <meta property="og:description" content="專業的咖啡沖煮參數、磨豆機刻度轉換與水質計算工具。">
 <meta property="og:image" content="https://hzroomcafe.github.io/Coffee-Brewing-and-Grind-Size/cover.png">
@@ -1069,6 +1069,22 @@ const i18n = {
     tweak_reset: '重置',
     changelog_title: '版本更新紀錄',
     changelog: [{
+      version: 'v7.5.5',
+      date: '2026.12',
+      changes: ['新增 Femobook A4Z（ZP6 同款刀盤，只適合濾泡；手沖約 12.5–17.5）與 Femobook A2（一圈 40 格；espresso 3–10、手沖 50–80 格）。', 'Femobook A5 也改成跟 A68 一樣的刻度盤讀法（圈數×10＋數字），手沖約 17.5–22.5。']
+    }, {
+      version: 'v7.5.4',
+      date: '2026.12',
+      changes: ['Femobook A68 改用刻度盤的讀法：圈數×10＋刻度盤數字，例如 17.3 是轉過一圈後在 7 再過 3 格。espresso 約 6.4–10.6、手沖約 15.5–20.5。']
+    }, {
+      version: 'v7.5.3',
+      date: '2026.12',
+      changes: ['磨豆機資料庫新增 Mahlkönig X64 SD（無段刻度 0–12：espresso 0–2、手沖約 3.5–7、法壓／冷萃 7–12）。', '新增 Femobook A68 與 A5（每格 0.008 mm、一圈 100 格）：A68 espresso 約 64–106、手沖約 155–205；A5 espresso 約 80–110、手沖約 175–225。']
+    }, {
+      version: 'v7.5.2',
+      date: '2026.12',
+      changes: ['電子秤新增 DiFluid Microbalance 與 Microbalance Ti（實驗中）。']
+    }, {
       version: 'v7.5.1',
       date: '2026.12',
       changes: ['新增配方：Sherry 6克三段沖（20・60・90）。']
@@ -1263,6 +1279,22 @@ const i18n = {
     tweak_reset: 'Reset',
     changelog_title: 'Release Notes',
     changelog: [{
+      version: 'v7.5.5',
+      date: 'Dec 2026',
+      changes: ['Added the Femobook A4Z (ZP6-style burrs, filter only; pour-over ~12.5–17.5) and Femobook A2 (40 clicks per turn; espresso 3–10, pour-over 50–80 clicks).', 'The Femobook A5 now uses the same dial reading as the A68 (turns × 10 + dial number); pour-over ~17.5–22.5.']
+    }, {
+      version: 'v7.5.4',
+      date: 'Dec 2026',
+      changes: ['Femobook A68 now uses the dial reading: turns × 10 + the dial number, e.g. 17.3 is one full turn, then 7 and 3 clicks. Espresso ~6.4–10.6, pour-over ~15.5–20.5.']
+    }, {
+      version: 'v7.5.3',
+      date: 'Dec 2026',
+      changes: ['Added the Mahlkönig X64 SD (stepless 0–12: espresso 0–2, pour-over ~3.5–7, French press/cold brew 7–12).', 'Added the Femobook A68 and A5 (0.008 mm per click, 100 clicks per turn): A68 espresso ~64–106, pour-over ~155–205; A5 espresso ~80–110, pour-over ~175–225.']
+    }, {
+      version: 'v7.5.2',
+      date: 'Dec 2026',
+      changes: ['Added DiFluid Microbalance and Microbalance Ti scales (beta).']
+    }, {
       version: 'v7.5.1',
       date: 'Dec 2026',
       changes: ['New recipe: Sherry 6g Three-Pour (20 · 60 · 90).']
@@ -1457,6 +1489,22 @@ const i18n = {
     tweak_reset: 'リセット',
     changelog_title: 'リリースノート',
     changelog: [{
+      version: 'v7.5.5',
+      date: '2026年12月',
+      changes: ['Femobook A4Z（ZP6同等の刃、フィルター専用。ハンドドリップ約12.5〜17.5）と Femobook A2（1回転40クリック。エスプレッソ3〜10、ハンドドリップ50〜80クリック）を追加。', 'Femobook A5 も A68 と同じダイヤルの読み方（回転数×10＋数字）に変更。ハンドドリップ約17.5〜22.5。']
+    }, {
+      version: 'v7.5.4',
+      date: '2026年12月',
+      changes: ['Femobook A68 をダイヤルの読み方に変更：回転数×10＋ダイヤルの数字。例えば 17.3 は1回転した後の 7 から3クリック。エスプレッソ約6.4〜10.6、ハンドドリップ約15.5〜20.5。']
+    }, {
+      version: 'v7.5.3',
+      date: '2026年12月',
+      changes: ['Mahlkönig X64 SD を追加（無段階0〜12：エスプレッソ0〜2、ハンドドリップ約3.5〜7、フレンチプレス・水出し7〜12）。', 'Femobook A68・A5 を追加（1クリック0.008 mm、1回転100クリック）：A68 はエスプレッソ約64〜106・ハンドドリップ約155〜205、A5 はエスプレッソ約80〜110・ハンドドリップ約175〜225。']
+    }, {
+      version: 'v7.5.2',
+      date: '2026年12月',
+      changes: ['DiFluid Microbalance と Microbalance Ti に対応しました（試験中）。']
+    }, {
       version: 'v7.5.1',
       date: '2026年12月',
       changes: ['レシピ追加：Sherry 6グラム3投（20・60・90）。']
@@ -2902,6 +2950,11 @@ function useDatabases(lang) {
       "e_opus": mg(g1, "Opus", uN, 0.1, [[0.5, 1], [1, 2.5], [2.5, 4.5], [4.5, 8.5], [8, 11]]),
       "e_ek43": mg(g1, "EK43", uN, 0.1, [[1, 1.5], [1.5, 2.5], [2.5, 5], [5, 8.5], [8.5, 11]]),
       "e_x54": mg(g1, "X54", uN, 0.1, [[1, 4], [4, 10], [10, 20], [20, 28], [28, 35]]),
+      "e_x64sd": mg(g1, "Mahlkönig X64 SD", uS, 0.1, [[null, null], [0, 2], [2, 3.5], [3.5, 7], [7, 12]]),
+      "e_femo68": mg(g1, "Femobook A68", uN, 0.1, [[3.6, 6.4], [6.4, 10.6], [10.6, 15.5], [15.5, 20.5], [20.5, 28.2]]),
+      "e_femoa5": mg(g1, "Femobook A5", uN, 0.1, [[5.5, 8], [8, 11], [11, 17.5], [17.5, 22.5], [22.5, 29.5]]),
+      "e_femoa4z": mg(g1, "Femobook A4Z", uN, 0.1, [[null, null], [null, null], [9, 12.5], [12.5, 17.5], [17.5, 24]]),
+      "e_femoa2": mg(g1, "Femobook A2", uC, 1, [[null, null], [3, 10], [10, 50], [50, 80], [80, 110]]),
       "e_phi": mg(g1, "Philos", uN, 1, [[0, 10], [10, 25], [25, 45], [45, 65], [65, 80]]),
       "e_nz": mg(g1, "Niche Zero", uN, 1, [[5, 10], [10, 20], [20, 30], [30, 45], [45, 50]]),
       "e_casa": mg(g1, "Lagom Casa", uN, 0.5, [[2, 6], [6, 10], [10, 13], [13, 17], [17, 30]]),
@@ -7645,6 +7698,48 @@ function BluefyGuide({
     className: "note"
   }, t('bluefy_note')));
 }
+const dfFrame = (func, cmd, data) => {
+  const b = [0xDF, 0xDF, func, cmd, data.length, ...data];
+  b.push(b.reduce((a, x) => a + x, 0) & 0xFF);
+  return new Uint8Array(b);
+};
+const dfParser = emit => {
+  let buf = [];
+  return dv => {
+    for (let i = 0; i < dv.byteLength; i++) buf.push(dv.getUint8(i));
+    if (buf.length > 512) buf = buf.slice(-128);
+    for (;;) {
+      let s = -1;
+      for (let i = 0; i < buf.length - 1; i++) if (buf[i] === 0xDF && buf[i + 1] === 0xDF) {
+        s = i;
+        break;
+      }
+      if (s < 0) {
+        buf = buf.slice(-1);
+        return;
+      }
+      if (buf.length - s < 6) {
+        buf = buf.slice(s);
+        return;
+      }
+      const len = buf[s + 4],
+        end = s + 5 + len + 1;
+      if (end > buf.length) {
+        buf = buf.slice(s);
+        return;
+      }
+      const f = buf.slice(s, end);
+      buf = buf.slice(end);
+      if ((f.slice(0, -1).reduce((a, x) => a + x, 0) & 0xFF) !== f[f.length - 1]) continue;
+      if (f[2] !== 3 || f[3] !== 0 || len < 13) continue;
+      const d = f.slice(5, 5 + len);
+      const raw = d[0] << 24 | d[1] << 16 | d[2] << 8 | d[3] | 0;
+      const unit = d[12];
+      const g = unit === 0 ? raw / 10 : unit === 1 ? raw / 1000 * 28.3495 : null;
+      if (g != null && isFinite(g)) emit(g);
+    }
+  };
+};
 const SCALE_DRIVERS = [{
   id: 'decent',
   name: 'Decent Scale / Half Decent',
@@ -7769,6 +7864,50 @@ const SCALE_DRIVERS = [{
     return {
       tare: async () => {
         await send(acaiaFrame(4, [0]));
+      },
+      stop: () => clearInterval(iv)
+    };
+  }
+}, {
+  id: 'difluid',
+  name: 'DiFluid Microbalance / Ti',
+  filters: ['Mb Ti', 'Microbalance', 'DiFluid'].map(n => ({
+    namePrefix: n
+  })),
+  services: [0x00dd, 0x00ee],
+  async setup(dev, emit) {
+    const g = await dev.gatt.connect();
+    let ch = null;
+    for (const sv of [0x00dd, 0x00ee]) {
+      try {
+        const svc = await g.getPrimaryService(sv);
+        ch = await svc.getCharacteristic(0xaa01);
+        break;
+      } catch (e) {}
+    }
+    if (!ch) throw new Error('DiFluid service not found');
+    const parse = dfParser(emit);
+    ch.addEventListener('characteristicvaluechanged', e => parse(e.target.value));
+    await ch.startNotifications();
+    let q = Promise.resolve();
+    let busy = false;
+    const send = bytes => {
+      q = q.then(() => ch.writeValueWithResponse ? ch.writeValueWithResponse(bytes) : ch.writeValue(bytes)).catch(() => {});
+      return q;
+    };
+    await send(dfFrame(1, 4, [0]));
+    await send(dfFrame(1, 0, [1]));
+    const poll = dfFrame(3, 0, []);
+    const iv = setInterval(() => {
+      if (!dev.gatt.connected || busy) return;
+      busy = true;
+      send(poll).then(() => {
+        busy = false;
+      });
+    }, 200);
+    return {
+      tare: async () => {
+        await send(dfFrame(3, 2, [1]));
       },
       stop: () => clearInterval(iv)
     };
